@@ -12,3 +12,4 @@ The course provides structured training for becoming an AI Engineer, covering AI
 - Stemming
 - Lemmatization
 - N-grams
+- Text processing
